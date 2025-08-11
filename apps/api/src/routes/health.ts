@@ -1,0 +1,7 @@
+import type { Router } from "express";
+
+export function registerHealthRoute(router: Router) {
+  router.get("/health", (_req, res) => {
+    res.json({ status: "ok" });
+  });
+}

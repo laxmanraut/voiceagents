@@ -1,0 +1,1 @@
+Goal: ship a small but production-grade voice agent SaaS: inbound/outbound calls, browser sandbox, flow editor, transcripts/analytics, Stripe billing, admin guardrails, and public docs + demo. Region: Asia/Kolkata; currency: INR.
